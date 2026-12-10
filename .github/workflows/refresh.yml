@@ -1,0 +1,56 @@
+name: refresh
+
+# Toda segunda refaz o catálogo e a situação dos links, valida e entrega por PR mergeado na hora.
+on:
+  schedule:
+    - cron: "0 9 * * 1" # segunda, 09:00 UTC (06:00 em Brasília)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refaz catálogo e índice
+        run: |
+          cp references/status.tsv "$RUNNER_TEMP/status-antes.tsv"
+          bash scripts/refresh.sh
+
+      - name: Valida
+        run: bash scripts/validate.sh
+
+      - name: Abre e mergeia o PR
+        run: |
+          if git diff --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          data=$(date -u +%F)
+          branch="chore/atualiza-catalogo-$data-$GITHUB_RUN_ID"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -A references
+          git commit -q -m "chore: atualiza catalogo e situacao dos links ($data)"
+          git push -q -u origin "$branch"
+          {
+            echo "Atualização automática do workflow \`refresh\` ([execução]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)). Validado com \`scripts/validate.sh\` antes do PR."
+            echo
+            bash scripts/diff-status.sh "$RUNNER_TEMP/status-antes.tsv" references/status.tsv
+          } > "$RUNNER_TEMP/corpo.md"
+          url=$(gh pr create --base main --head "$branch" \
+            --title "chore: atualiza catálogo e situação dos links ($data)" \
+            --body-file "$RUNNER_TEMP/corpo.md")
+          gh pr merge "$url" --squash --delete-branch
