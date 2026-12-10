@@ -2,7 +2,7 @@
 # Valida a skill antes de entrar na main. Uso: bash scripts/validate.sh
 # Confere: sintaxe dos scripts, frontmatter do SKILL.md e formato do status.tsv.
 set -u
-cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/.." || exit 1
 erros=0
 falha() { printf 'ERRO: %s\n' "$1"; erros=$((erros + 1)); }
 
