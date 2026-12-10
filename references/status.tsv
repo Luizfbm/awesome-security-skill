@@ -44,7 +44,7 @@ Network / IDS / IPS / Host IDS / Host IPS	zeek2es	113	https://github.com/corelig
 Network / IDS / IPS / Host IDS / Host IPS	DrKeithJones.com	114	https://drkeithjones.com	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
 Network / IDS / IPS / Host IDS / Host IPS	OSSEC	115	https://ossec.github.io/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
 Network / IDS / IPS / Host IDS / Host IPS	Suricata	116	http://suricata-ids.org/	site-fora	-	-	HTTP 000
-Network / IDS / IPS / Host IDS / Host IPS	Security Onion	117	http://blog.securityonion.net/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / IDS / IPS / Host IDS / Host IPS	Security Onion	117	http://blog.securityonion.net/	site-fora	-	-	HTTP 429
 Network / IDS / IPS / Host IDS / Host IPS	sshwatch	118	https://github.com/marshyski/sshwatch	parado	2013-07-21	55	
 Network / IDS / IPS / Host IDS / Host IPS	Stealth	119	https://fbb-git.gitlab.io/stealth/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
 Network / IDS / IPS / Host IDS / Host IPS	AIEngine	120	https://bitbucket.org/camp0/aiengine	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
@@ -106,7 +106,7 @@ Endpoint / Anti-Virus / Anti-Malware	rkhunter	225	http://rkhunter.sourceforge.ne
 Endpoint / Anti-Virus / Anti-Malware	ClamAv	226	http://www.clamav.net/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
 Endpoint / Content Disarm & Reconstruct	DocBleach	230	https://github.com/docbleach/DocBleach	arquivado	2023-09-18	160	
 Endpoint / Configuration Management	Fleet device management	234	https://github.com/fleetdm/fleet	ativo	2026-12-10	7339	
-Endpoint / Configuration Management	Rudder	235	http://www.rudder-project.org/	site-fora	-	-	HTTP 403
+Endpoint / Configuration Management	Rudder	235	http://www.rudder-project.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
 Endpoint / Authentication	google-authenticator	239	https://github.com/google/google-authenticator	arquivado	2020-09-28	5355	
 Endpoint / Authentication	Stegcloak	240	https://github.com/kurolabs/stegcloak	parado	2024-10-01	3942	
 Endpoint / Mobile / Android / iOS	android-security-awesome	244	https://github.com/ashishb/android-security-awesome	ativo	2026-12-09	9893	
@@ -144,7 +144,7 @@ Threat Intelligence	Internet Storm Center	281	https://www.dshield.org/reports.ht
 Threat Intelligence	AutoShun	282	https://www.autoshun.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
 Threat Intelligence	DNS-BH	283	http://www.malwaredomains.com/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
 Threat Intelligence	AlienVault Open Threat Exchange	284	http://www.alienvault.com/open-threat-exchange/dashboard	site-fora	-	-	HTTP 403
-Threat Intelligence	Tor Bulk Exit List	285	https://metrics.torproject.org/collector.html	site-fora	-	-	HTTP 000
+Threat Intelligence	Tor Bulk Exit List	285	https://metrics.torproject.org/collector.html	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
 Threat Intelligence	leakedin.com	286	http://www.leakedin.com/	site-fora	-	-	HTTP 000
 Threat Intelligence	FireEye OpenIOCs	287	https://github.com/fireeye/iocs	arquivado	2019-01-19	470	movido para github.com/mandiant/iocs
 Threat Intelligence	OpenVAS NVT Feed	288	http://www.openvas.org/openvas-nvt-feed.html	site-fora	-	-	HTTP 404
@@ -197,7 +197,7 @@ Web / Development	OWASP ZAP Node API	356	https://github.com/zaproxy/zap-api-node
 Web / Development	GuardRails	357	https://github.com/apps/guardrails	sumiu	-	-	repositório não encontrado (ou limite da API)
 Web / Development	Bearer	358	https://github.com/Bearer/bearer	ativo	2026-12-07	2809	
 Web / Development	Checkov	359	https://github.com/bridgecrewio/checkov/	ativo	2026-12-02	9214	
-Web / Development	TFSec	360	https://github.com/tfsec/tfsec/	ativo	2026-03-25	7057	movido para github.com/aquasecurity/tfsec
+Web / Development	TFSec	360	https://github.com/tfsec/tfsec/	ativo	2026-03-25	7056	movido para github.com/aquasecurity/tfsec
 Web / Development	KICS	361	https://github.com/Checkmarx/kics	ativo	2026-12-07	2764	
 Web / Development	Insider CLI	362	https://github.com/insidersec/insider	parado	2022-04-10	553	
 Web / Development	Full Stack Python Security	363	https://www.manning.com/books/full-stack-python-security	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
@@ -220,7 +220,7 @@ Big Data	Matano	394	https://github.com/matanolabs/matano	ativo	2025-01-08	1709
 Big Data	VAST	395	https://github.com/tenzir/vast	ativo	2026-12-10	773	movido para github.com/tenzir/tenzir
 DevOps	Securing DevOps	399	https://manning.com/books/securing-devops	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
 DevOps	ansible-os-hardening	400	https://github.com/dev-sec/ansible-os-hardening	ativo	2026-12-07	5570	movido para github.com/dev-sec/ansible-collection-hardening
-DevOps	Trivy	401	https://github.com/aquasecurity/trivy	ativo	2026-12-10	40133	
+DevOps	Trivy	401	https://github.com/aquasecurity/trivy	ativo	2026-12-10	40134	
 DevOps	Preflight	402	https://github.com/spectralops/preflight	parado	2022-11-27	158	
 DevOps	Teller	403	https://github.com/spectralops/teller	ativo	2026-01-27	3239	movido para github.com/tellerops/teller
 DevOps	cve-ape	404	https://github.com/baalmor/cve-ape	parado	2022-05-10	4	
@@ -308,6 +308,6 @@ Other Awesome Lists / Other Security Awesome Lists	Awesome Security Hardening	51
 Other Awesome Lists / Other Common Awesome Lists	awesome-awesomeness	517	https://github.com/bayandin/awesome-awesomeness	parado	2024-06-02	33834	
 Other Awesome Lists / Other Common Awesome Lists	lists	518	https://github.com/jnv/lists	ativo	2026-11-05	11711	
 Other Awesome Lists / Other Common Awesome Lists	Movies For Hacker	519	https://github.com/k4m4/movies-for-hackers	parado	2024-08-01	12036	
-Other Awesome Lists / Other Common Awesome Lists	Awesome Self-Hosted	520	https://github.com/awesome-selfhosted/awesome-selfhosted	ativo	2026-12-10	345006	
+Other Awesome Lists / Other Common Awesome Lists	Awesome Self-Hosted	520	https://github.com/awesome-selfhosted/awesome-selfhosted	ativo	2026-12-10	345009	
 Other Awesome Lists / Other Common Awesome Lists	Awesome Analytics	521	https://github.com/0xnr/awesome-analytics	ativo	2026-12-04	4340	movido para github.com/oxnr/awesome-analytics
-Other Awesome Lists / Other Common Awesome Lists	Awesome Sysadmin	522	https://github.com/awesome-foss/awesome-sysadmin	ativo	2026-10-22	35928	
+Other Awesome Lists / Other Common Awesome Lists	Awesome Sysadmin	522	https://github.com/awesome-foss/awesome-sysadmin	ativo	2026-10-22	35929	
