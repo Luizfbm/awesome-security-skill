@@ -1,0 +1,313 @@
+categoria	nome	linha	url	situacao	ultimo_push	estrelas	observacao
+Network / Network architecture	Network-segmentation-cheat-sheet	64	https://github.com/sergiomarotco/Network-segmentation-cheat-sheet	ativo	2026-02-02	3505	
+Network / Scanning / Pentesting	OpenVAS	68	http://www.openvas.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Scanning / Pentesting	Metasploit Framework	69	https://github.com/rapid7/metasploit-framework	ativo	2026-12-10	39793	
+Network / Scanning / Pentesting	Kali	70	https://www.kali.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Scanning / Pentesting	tsurugi	71	https://tsurugi-linux.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Scanning / Pentesting	pig	72	https://github.com/rafael-santiago/pig	parado	2020-11-02	475	
+Network / Scanning / Pentesting	scapy	73	https://github.com/gpotter2/awesome-scapy	ativo	2025-06-09	376	movido para github.com/secdev/awesome-scapy
+Network / Scanning / Pentesting	Pompem	74	https://github.com/rfunix/Pompem	parado	2022-08-30	1039	
+Network / Scanning / Pentesting	Nmap	75	https://nmap.org	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Scanning / Pentesting	Amass	76	https://github.com/owasp-amass/amass	ativo	2026-12-10	15622	
+Network / Scanning / Pentesting	Anevicon	77	https://github.com/rozgo/anevicon	sumiu	-	-	repositório não encontrado (ou limite da API)
+Network / Scanning / Pentesting	Finshir	78	https://github.com/isgasho/finshir	parado	2019-05-08	36	
+Network / Scanning / Pentesting	Legion	79	https://github.com/GoVanguard/legion	arquivado	2024-11-04	1055	movido para github.com/Abacus-Group-RTO/legion
+Network / Scanning / Pentesting	Lonkero	80	https://github.com/bountyyfi/lonkero	ativo	2026-12-07	1100	
+Network / Scanning / Pentesting	Sublist3r	81	https://github.com/aboul3la/Sublist3r	parado	2024-08-02	11110	
+Network / Scanning / Pentesting	RustScan	82	https://github.com/RustScan/RustScan	ativo	2026-12-07	20912	movido para github.com/bee-san/RustScan
+Network / Scanning / Pentesting	Boofuzz	83	https://github.com/jtpereyda/boofuzz	ativo	2026-09-21	2378	
+Network / Scanning / Pentesting	monsoon	84	https://github.com/RedTeamPentesting/monsoon	ativo	2026-11-19	500	
+Network / Scanning / Pentesting	Netz	85	https://github.com/spectralops/netz	parado	2021-05-11	396	
+Network / Scanning / Pentesting	Deepfence ThreatMapper	86	https://github.com/deepfence/ThreatMapper	ativo	2026-06-01	5339	
+Network / Scanning / Pentesting	Deepfence SecretScanner	87	https://github.com/deepfence/SecretScanner	ativo	2026-03-07	3399	
+Network / Scanning / Pentesting	Cognito Scanner	88	https://github.com/padok-team/cognito-scanner	parado	2024-02-16	113	
+Network / Monitoring / Logging	BoxyHQ	91	https://github.com/retracedhq/retraced	ativo	2026-08-07	453	
+Network / Monitoring / Logging	justniffer	92	http://justniffer.sourceforge.net/	site-fora	-	-	HTTP 403
+Network / Monitoring / Logging	httpry	93	http://dumpsterventures.com/jason/httpry/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Monitoring / Logging	ngrep	94	http://ngrep.sourceforge.net/	site-fora	-	-	HTTP 403
+Network / Monitoring / Logging	passivedns	95	https://github.com/gamelinux/passivedns	ativo	2026-11-09	1741	
+Network / Monitoring / Logging	sagan	96	http://sagan.quadrantsec.com/	site-fora	-	-	HTTP 000
+Network / Monitoring / Logging	ntopng	97	http://www.ntop.org/products/traffic-analysis/ntop/	site-fora	-	-	HTTP 404
+Network / Monitoring / Logging	Fibratus	98	https://github.com/rabbitstack/fibratus	ativo	2026-12-10	2582	
+Network / Monitoring / Logging	opensnitch	99	https://github.com/evilsocket/opensnitch	ativo	2026-07-26	14408	
+Network / Monitoring / Logging	wazuh	100	https://github.com/wazuh/wazuh	ativo	2026-12-10	18178	
+Network / Monitoring / Logging	Matano	101	https://github.com/matanolabs/matano	ativo	2025-01-08	1709	
+Network / Monitoring / Logging	Falco	102	https://falco.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Monitoring / Logging	VAST	103	https://github.com/tenzir/vast	ativo	2026-12-10	773	movido para github.com/tenzir/tenzir
+Network / Monitoring / Logging	Substation	104	https://github.com/brexhq/substation	ativo	2026-11-09	411	
+Network / Monitoring / Logging	Sigma2KQL	105	https://github.com/Khadinxc/Sigma2KQL	ativo	2026-12-08	5	
+Network / Monitoring / Logging	Sigma2SPL	106	https://github.com/Khadinxc/Sigma2SPL	ativo	2026-12-08	1	
+Network / Monitoring / Logging	TerraSigma	107	https://github.com/Khadinxc/TerraSigma	ativo	2026-12-08	5	
+Network / IDS / IPS / Host IDS / Host IPS	Snort	111	https://www.snort.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / IDS / IPS / Host IDS / Host IPS	Zeek	112	https://zeek.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / IDS / IPS / Host IDS / Host IPS	zeek2es	113	https://github.com/corelight/zeek2es	parado	2022-08-18	41	
+Network / IDS / IPS / Host IDS / Host IPS	DrKeithJones.com	114	https://drkeithjones.com	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / IDS / IPS / Host IDS / Host IPS	OSSEC	115	https://ossec.github.io/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / IDS / IPS / Host IDS / Host IPS	Suricata	116	http://suricata-ids.org/	site-fora	-	-	HTTP 000
+Network / IDS / IPS / Host IDS / Host IPS	Security Onion	117	http://blog.securityonion.net/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / IDS / IPS / Host IDS / Host IPS	sshwatch	118	https://github.com/marshyski/sshwatch	parado	2013-07-21	55	
+Network / IDS / IPS / Host IDS / Host IPS	Stealth	119	https://fbb-git.gitlab.io/stealth/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / IDS / IPS / Host IDS / Host IPS	AIEngine	120	https://bitbucket.org/camp0/aiengine	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / IDS / IPS / Host IDS / Host IPS	Denyhosts	121	http://denyhosts.sourceforge.net/	site-fora	-	-	HTTP 403
+Network / IDS / IPS / Host IDS / Host IPS	Fail2Ban	122	http://www.fail2ban.org/wiki/index.php/Main_Page	site-fora	-	-	HTTP 404
+Network / IDS / IPS / Host IDS / Host IPS	SSHGuard	123	http://www.sshguard.net/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / IDS / IPS / Host IDS / Host IPS	Lynis	124	https://cisofy.com/lynis/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / IDS / IPS / Host IDS / Host IPS	CrowdSec	125	https://github.com/crowdsecurity/crowdsec	ativo	2026-12-10	16030	
+Network / IDS / IPS / Host IDS / Host IPS	wazuh	126	https://github.com/wazuh/wazuh	ativo	2026-12-10	18178	
+Network / Honey Pot / Honey Net	awesome-honeypots	130	https://github.com/paralax/awesome-honeypots	ativo	2026-06-01	10718	
+Network / Honey Pot / Honey Net	HoneyPy	131	https://github.com/foospidy/HoneyPy	arquivado	2024-03-21	472	
+Network / Honey Pot / Honey Net	Conpot	132	http://conpot.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Honey Pot / Honey Net	Amun	133	https://github.com/zeroq/amun	parado	2024-05-16	63	
+Network / Honey Pot / Honey Net	Glastopf	134	http://glastopf.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Honey Pot / Honey Net	Kippo	135	https://github.com/desaster/kippo	parado	2023-11-19	1718	
+Network / Honey Pot / Honey Net	Kojoney	136	http://kojoney.sourceforge.net/	site-fora	-	-	HTTP 403
+Network / Honey Pot / Honey Net	HonSSH	137	https://github.com/tnich/honssh	arquivado	2022-01-02	374	
+Network / Honey Pot / Honey Net	Bifrozt	138	http://sourceforge.net/projects/bifrozt/	site-fora	-	-	HTTP 403
+Network / Honey Pot / Honey Net	HoneyDrive	139	http://bruteforce.gr/honeydrive	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Honey Pot / Honey Net	Cuckoo Sandbox	140	http://www.cuckoosandbox.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Honey Pot / Honey Net	T-Pot Honeypot Distro	141	http://dtag-dev-sec.github.io/mediator/feature/2017/11/07/t-pot-17.10.html	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Full Packet Capture / Forensic	tcpflow	145	https://github.com/simsong/tcpflow	ativo	2026-11-08	1785	
+Network / Full Packet Capture / Forensic	Deepfence PacketStreamer	146	https://github.com/deepfence/PacketStreamer	arquivado	2024-07-01	1928	
+Network / Full Packet Capture / Forensic	Xplico	147	http://www.xplico.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Full Packet Capture / Forensic	Moloch	148	https://github.com/aol/moloch	ativo	2026-12-10	7616	movido para github.com/arkime/arkime
+Network / Full Packet Capture / Forensic	OpenFPC	149	http://www.openfpc.org	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Full Packet Capture / Forensic	Dshell	150	https://github.com/USArmyResearchLab/Dshell	ativo	2026-11-09	5519	
+Network / Full Packet Capture / Forensic	stenographer	151	https://github.com/google/stenographer	arquivado	2021-07-26	1794	
+Network / Sniffer	wireshark	155	https://www.wireshark.org	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Sniffer	netsniff-ng	156	http://netsniff-ng.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Sniffer	Live HTTP headers 	157	https://addons.mozilla.org/en-US/firefox/addon/http-header-live/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Security Information & Event Management	Prelude	161	https://www.prelude-siem.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Security Information & Event Management	OSSIM	162	https://www.alienvault.com/open-threat-exchange/projects	site-fora	-	-	HTTP 403
+Network / Security Information & Event Management	FIR	163	https://github.com/certsocietegenerale/FIR	ativo	2026-09-14	2055	
+Network / Security Information & Event Management	LogESP	164	https://github.com/dogoncouch/LogESP	parado	2023-08-24	229	
+Network / Security Information & Event Management	wazuh	165	https://github.com/wazuh/wazuh	ativo	2026-12-10	18178	
+Network / Security Information & Event Management	VAST	166	https://github.com/tenzir/vast	ativo	2026-12-10	773	movido para github.com/tenzir/tenzir
+Network / Security Information & Event Management	Matano	167	https://github.com/matanolabs/matano	ativo	2025-01-08	1709	
+Network / VPN	OpenVPN	171	https://openvpn.net/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / VPN	Firezone	172	https://github.com/firezone/firezone	ativo	2026-12-10	9222	
+Network / VPN	TorForge	173	https://github.com/jery0843/torforge	sumiu	-	-	repositório não encontrado (ou limite da API)
+Network / Fast Packet Processing	DPDK	177	http://dpdk.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Fast Packet Processing	PFQ	178	https://github.com/pfq/PFQ	parado	2019-05-02	518	
+Network / Fast Packet Processing	PF_RING	179	http://www.ntop.org/products/packet-capture/pf_ring/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Fast Packet Processing	PF_RING ZC (Zero Copy)	180	http://www.ntop.org/products/packet-capture/pf_ring/pf_ring-zc-zero-copy/	site-fora	-	-	HTTP 404
+Network / Fast Packet Processing	PACKET_MMAP/TPACKET/AF_PACKET	181	https://elixir.bootlin.com/linux/latest/source/Documentation/networking/packet_mmap.rst	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Fast Packet Processing	netmap	182	http://info.iet.unipi.it/~luigi/netmap/	site-fora	-	-	HTTP 000
+Network / Firewall	pfSense	186	https://www.pfsense.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Firewall	OPNsense	187	https://opnsense.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Firewall	fwknop	188	https://www.cipherdyne.org/fwknop/	site-fora	-	-	HTTP 406
+Network / Anti-Spam	Spam Scanner	192	https://github.com/spamscanner	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Anti-Spam	rspamd	193	https://github.com/rspamd/rspamd	ativo	2026-12-10	2581	
+Network / Anti-Spam	SpamAssassin	194	https://spamassassin.apache.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Network / Anti-Spam	Scammer-List	195	https://scammerlist.now.sh/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Endpoint / Anti-Virus / Anti-Malware	Fastfinder	222	https://github.com/codeyourweb/fastfinder	ativo	2026-01-24	259	
+Endpoint / Anti-Virus / Anti-Malware	Linux Malware Detect	223	https://www.rfxn.com/projects/linux-malware-detect/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Endpoint / Anti-Virus / Anti-Malware	LOKI	224	https://github.com/Neo23x0/Loki	ativo	2026-01-12	3813	
+Endpoint / Anti-Virus / Anti-Malware	rkhunter	225	http://rkhunter.sourceforge.net/	site-fora	-	-	HTTP 403
+Endpoint / Anti-Virus / Anti-Malware	ClamAv	226	http://www.clamav.net/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Endpoint / Content Disarm & Reconstruct	DocBleach	230	https://github.com/docbleach/DocBleach	arquivado	2023-09-18	160	
+Endpoint / Configuration Management	Fleet device management	234	https://github.com/fleetdm/fleet	ativo	2026-12-10	7339	
+Endpoint / Configuration Management	Rudder	235	http://www.rudder-project.org/	site-fora	-	-	HTTP 403
+Endpoint / Authentication	google-authenticator	239	https://github.com/google/google-authenticator	arquivado	2020-09-28	5355	
+Endpoint / Authentication	Stegcloak	240	https://github.com/kurolabs/stegcloak	parado	2024-10-01	3942	
+Endpoint / Mobile / Android / iOS	android-security-awesome	244	https://github.com/ashishb/android-security-awesome	ativo	2026-12-09	9893	
+Endpoint / Mobile / Android / iOS	SecMobi Wiki	245	http://wiki.secmobi.com/	site-fora	-	-	HTTP 000
+Endpoint / Mobile / Android / iOS	OWASP Mobile Security Testing Guide	246	https://github.com/OWASP/owasp-mstg	ativo	2026-12-06	13406	movido para github.com/OWASP/mastg
+Endpoint / Mobile / Android / iOS	OSX Security Awesome	247	https://github.com/kai5263499/osx-security-awesome	ativo	2026-10-13	795	
+Endpoint / Mobile / Android / iOS	Themis	248	https://github.com/cossacklabs/themis	ativo	2026-04-24	1985	
+Endpoint / Mobile / Android / iOS	Mobile Security Wiki	249	https://mobilesecuritywiki.com/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Endpoint / Mobile / Android / iOS	Apktool	250	https://github.com/iBotPeaches/Apktool	ativo	2026-12-07	27521	
+Endpoint / Mobile / Android / iOS	jadx	251	https://github.com/skylot/jadx	ativo	2026-12-09	52292	
+Endpoint / Mobile / Android / iOS	enjarify	252	https://github.com/Storyyeller/enjarify	parado	2021-11-07	952	
+Endpoint / Mobile / Android / iOS	Android Storage Extractor	253	https://github.com/51j0/Android-Storage-Extractor	parado	2018-12-08	22	
+Endpoint / Mobile / Android / iOS	Quark-Engine	254	https://github.com/quark-engine/quark-engine	ativo	2026-12-02	1756	movido para github.com/ev-flow/quark-engine
+Endpoint / Mobile / Android / iOS	dotPeek	255	https://www.jetbrains.com/decompiler/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Endpoint / Mobile / Android / iOS	hardened_malloc	256	https://github.com/GrapheneOS/hardened_malloc	ativo	2026-12-06	2092	
+Endpoint / Mobile / Android / iOS	AMExtractor	257	https://github.com/ir193/AMExtractor	parado	2016-01-10	13	
+Endpoint / Mobile / Android / iOS	frida	258	https://github.com/frida/frida	ativo	2026-12-10	23211	
+Endpoint / Mobile / Android / iOS	UDcide	259	https://github.com/UDcide/udcide	parado	2021-06-02	41	
+Endpoint / Mobile / Android / iOS	reFlutter	260	https://github.com/ptswarm/reFlutter	arquivado	2022-04-11	1464	
+Endpoint / Forensics	grr	264	https://github.com/google/grr	ativo	2026-11-26	5124	
+Endpoint / Forensics	Volatility	265	https://github.com/volatilityfoundation/volatility	arquivado	2025-05-16	8059	
+Endpoint / Forensics	mig	266	http://mig.mozilla.org/	site-fora	-	-	HTTP 000
+Endpoint / Forensics	ir-rescue	267	https://github.com/diogo-fernan/ir-rescue	parado	2021-02-21	488	
+Endpoint / Forensics	Logdissect	268	https://github.com/dogoncouch/logdissect	parado	2024-08-07	162	
+Endpoint / Forensics	Meerkat	269	https://github.com/TonyPhipps/Meerkat	parado	2024-11-15	481	
+Endpoint / Forensics	Rekall	270	https://github.com/google/rekall	arquivado	2020-10-18	2009	
+Endpoint / Forensics	LiME	271	https://github.com/504ensicsLabs/LiME.git	ativo	2026-04-05	2065	movido para github.com/jtsylve/LiME
+Endpoint / Forensics	Maigret	272	https://github.com/soxoj/maigret	ativo	2026-12-10	41795	
+Threat Intelligence	abuse.ch	276	https://www.abuse.ch/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Threat Intelligence	Cyware Threat Intelligence Feeds	277	https://cyware.com/community/ctix-feeds	site-fora	-	-	HTTP 404
+Threat Intelligence	Emerging Threats - Open Source	278	http://doc.emergingthreats.net/bin/view/Main/EmergingFAQ	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Threat Intelligence	PhishTank	279	http://www.phishtank.com/	site-fora	-	-	HTTP 403
+Threat Intelligence	SBL / XBL / PBL / DBL / DROP / ROKSO	280	http://www.spamhaus.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Threat Intelligence	Internet Storm Center	281	https://www.dshield.org/reports.html	site-fora	-	-	HTTP 000
+Threat Intelligence	AutoShun	282	https://www.autoshun.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Threat Intelligence	DNS-BH	283	http://www.malwaredomains.com/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Threat Intelligence	AlienVault Open Threat Exchange	284	http://www.alienvault.com/open-threat-exchange/dashboard	site-fora	-	-	HTTP 403
+Threat Intelligence	Tor Bulk Exit List	285	https://metrics.torproject.org/collector.html	site-fora	-	-	HTTP 000
+Threat Intelligence	leakedin.com	286	http://www.leakedin.com/	site-fora	-	-	HTTP 000
+Threat Intelligence	FireEye OpenIOCs	287	https://github.com/fireeye/iocs	arquivado	2019-01-19	470	movido para github.com/mandiant/iocs
+Threat Intelligence	OpenVAS NVT Feed	288	http://www.openvas.org/openvas-nvt-feed.html	site-fora	-	-	HTTP 404
+Threat Intelligence	Project Honey Pot	289	http://www.projecthoneypot.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Threat Intelligence	virustotal	290	https://www.virustotal.com/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Threat Intelligence	IntelMQ	291	https://github.com/certtools/intelmq/	ativo	2026-04-28	1145	
+Threat Intelligence	CIFv2	292	https://github.com/csirtgadgets/massive-octo-spice	arquivado	2018-01-16	229	
+Threat Intelligence	MISP - Open Source Threat Intelligence Platform 	293	https://www.misp-project.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Threat Intelligence	PhishStats	294	https://phishstats.info/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Threat Intelligence	Threat Jammer	295	https://threatjammer.com	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Threat Intelligence	Cyberowl	296	https://github.com/karimhabush/cyberowl	ativo	2026-12-10	265	
+Social Engineering	Gophish	300	https://getgophish.com/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Organization	OWASP	306	http://www.owasp.org	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Organization	Portswigger	307	https://portswigger.net	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Web Application Firewall	ModSecurity	311	http://www.modsecurity.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Web Application Firewall	BunkerWeb	312	https://github.com/bunkerity/bunkerweb	ativo	2026-12-10	11386	
+Web / Web Application Firewall	NAXSI	313	https://github.com/nbs-system/naxsi	arquivado	2023-11-08	4787	
+Web / Web Application Firewall	sql_firewall	314	https://github.com/uptimejp/sql_firewall	parado	2015-09-23	175	
+Web / Web Application Firewall	ironbee	315	https://github.com/ironbee/ironbee	parado	2016-01-07	302	
+Web / Web Application Firewall	Curiefense	316	https://github.com/curiefense/curiefense	sumiu	-	-	repositório não encontrado (ou limite da API)
+Web / Web Application Firewall	open-appsec	317	https://github.com/openappsec/openappsec	ativo	2026-12-07	1767	
+Web / Scanning / Pentesting	Spyse	321	https://spyse.com/	site-fora	-	-	HTTP 000
+Web / Scanning / Pentesting	sqlmap	323	http://sqlmap.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Scanning / Pentesting	ZAP	324	https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Scanning / Pentesting	OWASP Testing Checklist v4	325	https://www.owasp.org/index.php/Testing_Checklist	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Scanning / Pentesting	w3af	326	http://w3af.org/	site-fora	-	-	HTTP 000
+Web / Scanning / Pentesting	Recon-ng	327	https://github.com/lanmaster53/recon-ng	ativo	2026-10-05	6098	
+Web / Scanning / Pentesting	PTF	328	https://github.com/trustedsec/ptf	parado	2024-09-22	5589	
+Web / Scanning / Pentesting	Infection Monkey	329	https://github.com/guardicore/monkey	ativo	2026-11-03	7143	
+Web / Scanning / Pentesting	ACSTIS	330	https://github.com/tijme/angularjs-csti-scanner	parado	2021-10-20	324	
+Web / Scanning / Pentesting	padding-oracle-attacker	331	https://github.com/KishanBagaria/padding-oracle-attacker	parado	2023-02-03	222	
+Web / Scanning / Pentesting	is-website-vulnerable	332	https://github.com/lirantal/is-website-vulnerable	ativo	2026-11-04	2043	
+Web / Scanning / Pentesting	PhpSploit	333	https://github.com/nil0x42/phpsploit	parado	2024-05-06	2516	
+Web / Scanning / Pentesting	Keyscope	334	https://github.com/SpectralOps/keyscope	ativo	2025-07-24	414	
+Web / Scanning / Pentesting	Cyclops	335	https://github.com/v8blink/Chromium-based-XSS-Taint-Tracking	parado	2024-06-30	127	
+Web / Scanning / Pentesting	Scanmycode CE (Community Edition)	336	https://github.com/marcinguy/scanmycode-ce	sumiu	-	-	repositório não encontrado (ou limite da API)
+Web / Scanning / Pentesting	recon	337	https://github.com/rusty-ferris-club/recon	parado	2022-12-18	37	
+Web / Scanning / Pentesting	CakeFuzzer	338	https://github.com/Zigrin-Security/CakeFuzzer	ativo	2025-07-22	105	
+Web / Scanning / Pentesting	Artemis	339	https://github.com/CERT-Polska/Artemis/	ativo	2026-12-10	1278	
+Web / Scanning / Pentesting	Trust Scan	340	https://github.com/undeadlist/trust-scan	ativo	2026-03-25	5	
+Web / Scanning / Pentesting	react2shell-scanner	341	https://github.com/nxgn-kd01/react2shell-scanner	ativo	2026-01-02	4	
+Web / Scanning / Pentesting	shai-hulud-scanner	342	https://github.com/nxgn-kd01/shai-hulud-scanner	ativo	2026-01-02	5	
+Web / Runtime Application Self-Protection	Sqreen	347	https://www.sqreen.io/	site-fora	-	-	HTTP 000
+Web / Runtime Application Self-Protection	OpenRASP	348	https://github.com/baidu/openrasp	ativo	2025-10-02	2992	
+Web / Development	API Security in Action	352	https://www.manning.com/books/api-security-in-action	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Development	Secure by Design	353	https://www.manning.com/books/secure-by-design?a_aid=danbjson&a_bid=0b3fac80	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Development	Understanding API Security	354	https://www.manning.com/books/understanding-api-security	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Development	OAuth 2 in Action	355	https://www.manning.com/books/oauth-2-in-action	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Development	OWASP ZAP Node API	356	https://github.com/zaproxy/zap-api-nodejs	ativo	2026-12-08	60	
+Web / Development	GuardRails	357	https://github.com/apps/guardrails	sumiu	-	-	repositório não encontrado (ou limite da API)
+Web / Development	Bearer	358	https://github.com/Bearer/bearer	ativo	2026-12-07	2809	
+Web / Development	Checkov	359	https://github.com/bridgecrewio/checkov/	ativo	2026-12-02	9214	
+Web / Development	TFSec	360	https://github.com/tfsec/tfsec/	ativo	2026-03-25	7057	movido para github.com/aquasecurity/tfsec
+Web / Development	KICS	361	https://github.com/Checkmarx/kics	ativo	2026-12-07	2764	
+Web / Development	Insider CLI	362	https://github.com/insidersec/insider	parado	2022-04-10	553	
+Web / Development	Full Stack Python Security	363	https://www.manning.com/books/full-stack-python-security	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Development	Making Sense of Cyber Security	364	https://www.manning.com/books/making-sense-of-cyber-security	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Development	Security Checklist by OWASP	365	https://owasp.org/www-project-application-security-verification-standard/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Web / Development	Pompelmi	366	https://github.com/pompelmi/pompelmi	ativo	2026-05-23	681	
+Exploits & Payloads	PayloadsAllTheThings	370	https://github.com/swisskyrepo/PayloadsAllTheThings	ativo	2026-12-09	83392	
+Red Team Infrastructure Deployment	Redcloud	374	https://github.com/khast3x/Redcloud	parado	2022-08-24	1285	
+Red Team Infrastructure Deployment	Axiom	375	https://github.com/pry0cc/axiom	parado	2024-09-30	4442	
+Blue Team Infrastructure Deployment	MutableSecurity	379	https://github.com/MutableSecurity/mutablesecurity	arquivado	2023-02-12	50	
+Usability	Usable Security Course	383	https://pt.coursera.org/learn/usable-security	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Big Data	data_hacking	387	https://github.com/ClickSecurity/data_hacking	parado	2019-03-05	785	movido para github.com/SuperCowPowers/data_hacking
+Big Data	hadoop-pcap	388	https://github.com/RIPE-NCC/hadoop-pcap	arquivado	2023-06-14	215	
+Big Data	Workbench	389	http://workbench.readthedocs.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Big Data	OpenSOC	390	https://github.com/OpenSOC/opensoc	parado	2020-02-19	585	
+Big Data	Apache Metron (incubating)	391	https://github.com/apache/incubator-metron	arquivado	2025-08-13	870	movido para github.com/apache/metron
+Big Data	Apache Spot (incubating)	392	https://github.com/apache/incubator-spot	arquivado	2023-04-21	353	
+Big Data	binarypig	393	https://github.com/endgameinc/binarypig	parado	2014-07-14	144	
+Big Data	Matano	394	https://github.com/matanolabs/matano	ativo	2025-01-08	1709	
+Big Data	VAST	395	https://github.com/tenzir/vast	ativo	2026-12-10	773	movido para github.com/tenzir/tenzir
+DevOps	Securing DevOps	399	https://manning.com/books/securing-devops	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+DevOps	ansible-os-hardening	400	https://github.com/dev-sec/ansible-os-hardening	ativo	2026-12-07	5570	movido para github.com/dev-sec/ansible-collection-hardening
+DevOps	Trivy	401	https://github.com/aquasecurity/trivy	ativo	2026-12-10	40133	
+DevOps	Preflight	402	https://github.com/spectralops/preflight	parado	2022-11-27	158	
+DevOps	Teller	403	https://github.com/spectralops/teller	ativo	2026-01-27	3239	movido para github.com/tellerops/teller
+DevOps	cve-ape	404	https://github.com/baalmor/cve-ape	parado	2022-05-10	4	
+DevOps	Selefra	405	https://github.com/selefra/selefra	parado	2023-08-30	543	
+Terminal	shellfirm	409	https://github.com/kaplanelad/shellfirm	ativo	2026-11-28	956	
+Terminal	shellclear	410	https://github.com/rusty-ferris-club/shellclear	parado	2023-05-15	228	
+Operating Systems / Privacy & Security	Qubes OS	417	https://www.qubes-os.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Operating Systems / Privacy & Security	Whonix	418	https://www.whonix.org	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Operating Systems / Privacy & Security	Tails OS	419	https://tails.boum.org/	site-fora	-	-	HTTP 000
+Operating Systems / Online resources	Security related Operating Systems @ Rawsec	423	https://inventory.raw.pm/operating_systems.html	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Operating Systems / Online resources	Best Linux Penetration Testing Distributions @ CyberPunk	424	https://www.cyberpunk.rs/category/pentest-linux-distros	site-fora	-	-	HTTP 000
+Operating Systems / Online resources	Security @ Distrowatch	425	http://distrowatch.com/search.php?category=Security	site-fora	-	-	HTTP 403
+Operating Systems / Online resources	Hardening Windows 10	426	https://www.hardenwindows10forsecurity.com/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Datastores	databunker	430	https://databunker.org/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Datastores	acra	431	https://github.com/cossacklabs/acra	ativo	2026-04-23	1504	
+Datastores	blackbox	432	https://github.com/StackExchange/blackbox	arquivado	2025-11-05	6755	
+Datastores	confidant	433	https://github.com/lyft/confidant	arquivado	2025-02-14	1850	
+Datastores	dotgpg	434	https://github.com/ConradIrwin/dotgpg	parado	2018-04-04	169	
+Datastores	redoctober	435	https://github.com/cloudflare/redoctober	arquivado	2026-05-04	1413	
+Datastores	aws-vault	436	https://github.com/99designs/aws-vault	ativo	2025-12-30	8995	
+Datastores	credstash	437	https://github.com/fugue/credstash	parado	2022-02-09	2061	
+Datastores	chamber	438	https://github.com/segmentio/chamber	ativo	2026-07-14	2613	
+Datastores	Safe	439	https://github.com/starkandwayne/safe	parado	2024-02-16	421	movido para github.com/egen/safe
+Datastores	Sops	440	https://github.com/mozilla/sops	ativo	2026-12-07	24011	movido para github.com/getsops/sops
+Datastores	passbolt	441	https://www.passbolt.com/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Datastores	passpie	442	https://github.com/marcwebbie/passpie	parado	2024-03-28	913	
+Datastores	Vault	443	https://www.vaultproject.io/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Datastores	LunaSec	444	https://github.com/lunasec-io/lunasec	parado	2024-05-02	1473	
+Fraud prevention	FingerprintJS	448	https://github.com/fingerprintjs/fingerprintjs	ativo	2026-12-05	28925	
+Fraud prevention	FingerprintJS Android	449	https://github.com/fingerprintjs/fingerprint-android	ativo	2025-08-08	750	movido para github.com/fingerprintjs/fingerprintjs-android
+EBooks	Holistic Info-Sec for Web Developers	453	https://holisticinfosecforwebdevelopers.com/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Docker Security - Quick Reference: For DevOps Engineers	454	https://binarymist.io/publication/docker-security/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	How to Hack Like a Pornstar	455	https://books2read.com/u/bWzdBx	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	How to Hack Like a Legend	456	https://amzn.to/2uWh1Up	site-fora	-	-	HTTP 404
+EBooks	How to Investigate Like a Rockstar	457	https://books2read.com/u/4jDWoZ	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Real World Cryptography	458	https://www.manning.com/books/real-world-cryptography	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	AWS Security	459	https://www.manning.com/books/aws-security?utm_source=github&utm_medium=organic&utm_campaign=book_shields_aws_1_31_20	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	The Art of Network Penetration Testing	460	https://www.manning.com/books/the-art-of-network-penetration-testing	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Spring Boot in Practice	461	https://www.manning.com/books/spring-boot-in-practice	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Self-Sovereign Identity	462	https://www.manning.com/books/self-sovereign-identity	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Data Privacy	463	https://www.manning.com/books/data-privacy	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Cyber Security Career Guide	464	https://www.manning.com/books/cyber-security-career-guide	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Secret Key Cryptography	465	https://www.manning.com/books/secret-key-cryptography	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	The Security Engineer Handbook	466	https://securityhandbook.io/	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Cyber Threat Hunting	467	https://www.manning.com/books/cyber-threat-hunting	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Edge Computing Technology and Applications	468	https://www.manning.com/books/edge-computing-technology-and-applications	site-fora	-	-	HTTP 404
+EBooks	Spring Security in Action, Second Edition	469	https://www.manning.com/books/spring-security-in-action-second-edition	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Azure Security	470	https://www.manning.com/books/azure-security-2	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Node.js Secure Coding: Defending Against Command Injection Vulnerabilities	471	https://www.nodejs-security.com	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Node.js Secure Coding: Prevention and Exploitation of Path Traversal Vulnerabilities	472	https://www.nodejs-security.com/book/path-traversal	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+EBooks	Grokking Web Application Security	473	https://www.manning.com/books/grokking-web-application-security	site-no-ar	-	-	HTTP 200; atividade do projeto não verificada
+Other Awesome Lists / Other Security Awesome Lists	Android Security Awesome	479	https://github.com/ashishb/android-security-awesome	ativo	2026-12-09	9893	
+Other Awesome Lists / Other Security Awesome Lists	Awesome ARM Exploitation	480	https://github.com/HenryHoggard/awesome-arm-exploitation	parado	2024-01-04	370	
+Other Awesome Lists / Other Security Awesome Lists	Awesome CTF	481	https://github.com/apsdehal/awesome-ctf	parado	2024-07-22	12054	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Cyber Skills	482	https://github.com/joe-shenouda/awesome-cyber-skills	ativo	2026-11-30	4850	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Personal Security	483	https://github.com/Lissy93/personal-security-checklist	ativo	2026-12-01	23004	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Hacking	484	https://github.com/carpedm20/awesome-hacking	parado	2024-06-02	17668	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Honeypots	485	https://github.com/paralax/awesome-honeypots	ativo	2026-06-01	10718	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Malware Analysis	486	https://github.com/rshipp/awesome-malware-analysis	parado	2024-06-07	14509	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Security Newsletters	487	https://github.com/TalEliyahu/awesome-security-newsletters	ativo	2026-11-13	1378	
+Other Awesome Lists / Other Security Awesome Lists	Awesome PCAP Tools	488	https://github.com/caesar0301/awesome-pcaptools	ativo	2025-09-03	3451	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Pentest	489	https://github.com/enaqx/awesome-pentest	ativo	2026-07-25	27968	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Privacy	490	https://github.com/lissy93/awesome-privacy	ativo	2026-12-05	10178	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Linux Containers	491	https://github.com/Friz-zy/awesome-linux-containers	parado	2024-04-09	2114	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Incident Response	492	https://github.com/meirwah/awesome-incident-response	ativo	2026-11-26	9648	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Web Hacking	493	https://github.com/infoslack/awesome-web-hacking	ativo	2026-10-29	7383	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Electron.js Hacking	494	https://github.com/doyensec/awesome-electronjs-hacking	ativo	2026-11-29	694	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Threat Intelligence	495	https://github.com/hslatman/awesome-threat-intelligence	ativo	2026-10-30	10933	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Threat Modeling	496	https://github.com/redshiftzero/awesome-threat-modeling	parado	2024-06-28	175	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Pentest Cheat Sheets	497	https://github.com/coreb1t/awesome-pentest-cheat-sheets	arquivado	2024-02-16	4404	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Industrial Control System Security	498	https://github.com/mpesen/awesome-industrial-control-system-security	parado	2016-05-27	32	movido para github.com/mekin/awesome-industrial-control-system-security
+Other Awesome Lists / Other Security Awesome Lists	Awesome YARA	499	https://github.com/InQuest/awesome-yara	ativo	2026-06-15	4333	movido para github.com/pedramamini/awesome-yara
+Other Awesome Lists / Other Security Awesome Lists	Awesome Threat Detection and Hunting	500	https://github.com/0x4D31/awesome-threat-detection	ativo	2026-01-05	4826	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Container Security	501	https://github.com/kai5263499/container-security-awesome	parado	2019-03-07	19	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Crypto Papers	502	https://github.com/pFarb/awesome-crypto-papers	parado	2024-10-17	2117	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Shodan Search Queries	503	https://github.com/jakejarvis/awesome-shodan-queries	parado	2024-05-27	7896	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Censys Queries	504	https://github.com/thehappydinoa/awesome-censys-queries	ativo	2026-11-23	1252	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Anti Forensics	505	https://github.com/remiflavien1/awesome-anti-forensic	parado	2023-11-27	1060	movido para github.com/shadawck/awesome-anti-forensic
+Other Awesome Lists / Other Security Awesome Lists	Awesome Security Talks & Videos	506	https://github.com/PaulSec/awesome-sec-talks	ativo	2026-02-17	4254	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Bluetooth Security	507	https://github.com/engn33r/awesome-bluetooth-security	ativo	2025-10-03	627	
+Other Awesome Lists / Other Security Awesome Lists	Awesome WebSocket Security	508	https://github.com/PalindromeLabs/awesome-websocket-security	parado	2022-01-10	313	
+Other Awesome Lists / Other Security Awesome Lists	Security Acronyms	509	https://github.com/cloudsecurelab/security-acronyms	ativo	2026-04-10	52	
+Other Awesome Lists / Other Security Awesome Lists	Awesome SOAR	510	https://github.com/correlatedsecurity/Awesome-SOAR	parado	2024-08-26	1015	
+Other Awesome Lists / Other Security Awesome Lists	Awesome Security Hardening	511	https://github.com/decalage2/awesome-security-hardening	ativo	2026-12-07	6634	
+Other Awesome Lists / Other Common Awesome Lists	awesome-awesomeness	517	https://github.com/bayandin/awesome-awesomeness	parado	2024-06-02	33834	
+Other Awesome Lists / Other Common Awesome Lists	lists	518	https://github.com/jnv/lists	ativo	2026-11-05	11711	
+Other Awesome Lists / Other Common Awesome Lists	Movies For Hacker	519	https://github.com/k4m4/movies-for-hackers	parado	2024-08-01	12036	
+Other Awesome Lists / Other Common Awesome Lists	Awesome Self-Hosted	520	https://github.com/awesome-selfhosted/awesome-selfhosted	ativo	2026-12-10	345006	
+Other Awesome Lists / Other Common Awesome Lists	Awesome Analytics	521	https://github.com/0xnr/awesome-analytics	ativo	2026-12-04	4340	movido para github.com/oxnr/awesome-analytics
+Other Awesome Lists / Other Common Awesome Lists	Awesome Sysadmin	522	https://github.com/awesome-foss/awesome-sysadmin	ativo	2026-10-22	35928	
