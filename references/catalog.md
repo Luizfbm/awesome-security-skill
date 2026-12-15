@@ -1,4 +1,4 @@
-<!-- Cópia de https://github.com/sbilly/awesome-security (MIT, (c) 2014 sbilly), commit 51b613c 2026-01-11, baixada em 2026-12-10. Não edite: rode scripts/refresh.sh. -->
+<!-- Cópia de https://github.com/sbilly/awesome-security (MIT, (c) 2014 sbilly), commit 51b613c 2026-01-11, baixada em 2026-12-15. Não edite: rode scripts/refresh.sh. -->
 
 # Awesome Security
 
